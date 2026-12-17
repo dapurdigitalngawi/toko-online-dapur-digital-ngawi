@@ -1,0 +1,348 @@
+{
+  "products": [
+    {
+      "id": "kit-jualan-wa-umkm",
+      "cat": "umkm",
+      "catLabel": "Kit Jualan WhatsApp",
+      "title": "Kit Jualan WhatsApp UMKM",
+      "image": "images/10-display-kit-jualan-wa-umkm.webp",
+      "normalPrice": 61000,
+      "promoPrice": 48800,
+      "format": "Akses Google Drive — 5 dokumen (Panduan Setup WhatsApp Business, 100 Template Chat, 30 Teks Status WA, 30 Prompt AI, Checklist 7 Hari). Sekali bayar, pakai selamanya.",
+      "summary": "Bingung harus balas chat pembeli bagaimana? Kit Jualan WhatsApp UMKM berisi semua teks yang Anda butuhkan untuk jualan lebih rapi lewat WA — tinggal salin, ganti nama produk dan harga, lalu kirim.",
+      "perks": [
+        "100 template chat siap salin",
+        "30 teks status + 30 prompt AI",
+        "Panduan setup WhatsApp Business"
+      ],
+      "details": [
+        "Panduan Setup WhatsApp Business langkah demi langkah",
+        "100 Template Chat, dari sapaan sampai minta testimoni",
+        "30 Teks Status WA siap pasang",
+        "30 Prompt AI untuk promo dan broadcast",
+        "Checklist 7 Hari jualan lewat status"
+      ]
+    },
+    {
+      "id": "ebook-prompt-77777",
+      "cat": "prompt",
+      "catLabel": "Ebook Prompt AI",
+      "title": "Ebook 77.777 Prompt AI — Starter Edition",
+      "image": "images/03a-display-ebook-prompt-77777.webp",
+      "normalPrice": 58000,
+      "promoPrice": 46400,
+      "format": "PDF Siap Pakai (Google Drive)",
+      "summary": "Koleksi template prompt siap copy-paste + Sistem Matriks Generator 77.777+ kombinasi untuk konten, jualan UMKM, WA & kuliah.",
+      "perks": [
+        "Rumus 5 Komponen Prompt Anti-Gagal (P-K-T-G-F)",
+        "Mesin Matriks 77.777+ Kombinasi 20 Bidang Usaha",
+        "Template Konten Sosmed, Copywriting, WA Closing & Karier"
+      ],
+      "details": [
+        "Rumus Emas P-K-T-G-F agar jawaban ChatGPT/Gemini/Claude tajam & natural",
+        "Pola Induk & Tabel Matriks Generator 77.777+ Kombinasi (20 Bidang × Audiens × Gaya × Format)",
+        "Prompt Kalender Konten 30 Hari, 25 Hook Video & Carousel 7 Slide",
+        "Prompt Copywriting PAS, AIDA, Paket Bundling & Penanganan 'Kok Mahal?'",
+        "Prompt Admin WhatsApp Business, Google Maps, HPP, SOP UMKM, Excel & Mahasiswa"
+      ]
+    },
+    {
+      "id": "ebook-prompt-99999",
+      "cat": "prompt",
+      "catLabel": "Master Prompt AI Pro",
+      "title": "Ebook 99.999 Master Prompt AI — Pro Master Edition",
+      "image": "images/03b-display-ebook-prompt-99999.webp",
+      "normalPrice": 78000,
+      "promoPrice": 62400,
+      "format": "PDF Edisi Pro (Google Drive)",
+      "summary": "Koleksi Master Prompt kelas pro & matriks 99.999+ kombinasi untuk marketing funnel, foto produk studio AI, video viral & otomasi.",
+      "perks": [
+        "Advanced Prompting & Sistem Matriks 99.999+ Kombinasi",
+        "Prompt Foto Produk Studio AI, Kemasan & Video Sinematik",
+        "Prompt Funnel, Landing Page, Ads, SEO Marketplace & CS AI"
+      ],
+      "details": [
+        "Teknik Pro: Chain-of-Thought, Brand Voice Cloning & 25 Power Modifiers",
+        "Master Prompt Value Ladder Bisnis, Landing Page 9 Seksi & Kampanye Launching 14 Hari",
+        "Master Prompt Foto Produk AI Studio (Kuliner, Skincare, Fashion, Mockup 3D, Kemasan)",
+        "Master Prompt Skrip TikTok/Reels per Detik, B-Roll Video AI & Meta/TikTok Ads",
+        "Master Prompt SEO Shopee/TikTok Shop, Live Affiliate, Knowledge Base CS AI & Analis CFO Excel"
+      ]
+    },
+    {
+      "id": "ebook-umkm-bisnis",
+      "cat": "umkm",
+      "catLabel": "Ebook Bisnis UMKM",
+      "title": "Ebook Paket UMKM Bisnis: Panduan Usaha Naik Kelas",
+      "image": "images/02-display-ebook-umkm-bisnis.webp",
+      "normalPrice": 98000,
+      "promoPrice": 78400,
+      "format": "PDF Lengkap (Google Drive)",
+      "summary": "Buku pegangan praktis mengubah usaha rumahan jadi brand rapi, untung sehat, mudah ditemukan di Google & banjir repeat order.",
+      "perks": [
+        "Fondasi Positioning USP & Anti Perang Harga",
+        "Rumus HPP, Margin Sehat, Bundling & Harga Reseller",
+        "Optimasi Google Maps, Script Closing WA & Peta Aksi 30 Hari"
+      ],
+      "details": [
+        "Bab 1: Menentukan Keunggulan Unik (USP) & Mencegah 5 Kebocoran Usaha",
+        "Bab 2: Simulasi Nyata Perhitungan HPP, Margin 40%, Harga Marketplace & Psikologi Bundling",
+        "Bab 3: Etalase Digital Wajib (Google Maps Bisnis, Katalog & Script Closing WA Business, Web)",
+        "Bab 4: Rumus Pelipat Omzet, Sistem Repeat Order, Kolaborasi Lokal & Checklist Eksekusi 30 Hari"
+      ]
+    },
+    {
+      "id": "spreadsheet-umkm",
+      "cat": "umkm",
+      "catLabel": "Paket Spreadsheet UMKM",
+      "title": "Paket Spreadsheet UMKM 5-in-1 (Excel & Google Sheets)",
+      "image": "images/04-display-paket-spreadsheet-umkm.webp",
+      "normalPrice": 98000,
+      "promoPrice": 78400,
+      "format": "5 File .XLSX Rumus Otomatis (Google Drive)",
+      "summary": "5 template spreadsheet bisnis siap pakai dengan rumus otomatis—bisa dibuka di Excel HP/Laptop maupun Google Sheets!",
+      "perks": [
+        "Pembukuan Kas & Laporan Laba Rugi + Grafik Otomatis",
+        "Kalkulator HPP Resep, Harga Marketplace Anti-Boncos & BEP",
+        "Stok Barang, Rekap Order/CRM, Invoice & Kalender Konten + ROAS"
+      ],
+      "details": [
+        "File 1: Pembukuan Arus Kas Harian & Laporan Laba Rugi Otomatis + Grafik",
+        "File 2: Kalkulator HPP per Produk, Simulasi Potongan Admin Marketplace & Hitung BEP",
+        "File 3: Manajemen Stok Barang Masuk/Keluar & Peringatan Restock Warna Otomatis",
+        "File 4: Rekap Order Harian, Database Loyalitas Pelanggan (CRM) & Template Invoice Siap Cetak",
+        "File 5: Kalender Konten 30 Hari (Sudah Terisi 30 Ide!) & Kalkulator Budget Iklan ROAS"
+      ],
+      "variants": [
+        {
+          "id": "spreadsheet-umkm",
+          "name": "Paket Lengkap 5-in-1 (Semua 5 File Spreadsheet)",
+          "normal": 98000,
+          "promo": 78400
+        },
+        {
+          "id": "spr-kas",
+          "name": "Satuan: Pembukuan Arus Kas & Laba Rugi UMKM",
+          "normal": 30000,
+          "promo": 24000
+        },
+        {
+          "id": "spr-hpp",
+          "name": "Satuan: Kalkulator HPP, Harga Marketplace & BEP",
+          "normal": 30000,
+          "promo": 24000
+        },
+        {
+          "id": "spr-stok",
+          "name": "Satuan: Manajemen Stok Barang & Inventori UMKM",
+          "normal": 30000,
+          "promo": 24000
+        },
+        {
+          "id": "spr-crm",
+          "name": "Satuan: Rekap Order, CRM Pelanggan & Invoice",
+          "normal": 30000,
+          "promo": 24000
+        },
+        {
+          "id": "spr-konten",
+          "name": "Satuan: Kalender Konten 30 Hari & Kalkulator ROAS",
+          "normal": 30000,
+          "promo": 24000
+        }
+      ]
+    },
+    {
+      "id": "ebook-sosmed-ai",
+      "cat": "ai",
+      "catLabel": "Ebook Sosial Media AI",
+      "title": "Paket Ebook Pengelolaan Sosial Media dengan AI",
+      "image": "images/05-display-ebook-sosmed-ai.webp",
+      "normalPrice": 88000,
+      "promoPrice": 70400,
+      "format": "PDF Lengkap (Google Drive)",
+      "summary": "Rahasia merancang ide, hook Reels/TikTok, carousel IG, dan jadwal konten 30 hari penuh hanya dalam 1 hari kerja dengan AI.",
+      "perks": [
+        "Checklist Bio 5 Detik & Rumus 4 Pilar Konten (40-25-20-15)",
+        "Workflow Content Batching 30 Hari dalam 1 Hari",
+        "Struktur Video FYP, Bank Prompt Admin & Cara Baca Insight"
+      ],
+      "details": [
+        "Optimasi Profil, Bio Penarik Klik & Strategi Pin Konten Instagram/TikTok",
+        "Tabel Komposisi 4 Pilar Konten agar Akun Tidak Membosankan & Dipercaya",
+        "Jadwal Jam-per-Jam Produksi Konten Sebulan dalam 1 Hari (Content Batching)",
+        "Anatomi Video 30 Detik Anti-Skip + Bank Prompt Khusus Admin Sosmed & Evaluasi Analitik"
+      ]
+    },
+    {
+      "id": "ebook-afiliator-ai",
+      "cat": "ai",
+      "catLabel": "Ebook Affiliate AI",
+      "title": "Ebook Pengelolaan Afiliator dengan AI (TikTok & Shopee)",
+      "image": "images/06-display-ebook-afiliator-ai.webp",
+      "normalPrice": 98000,
+      "promoPrice": 78400,
+      "format": "PDF Lengkap (Google Drive)",
+      "summary": "Panduan meraih komisi rutin tanpa stok barang (termasuk konten tanpa wajah) + cara brand merekrut & mengelola tim afiliator.",
+      "perks": [
+        "Riset Produk Komisi Tinggi & Mudah Pecah Telur",
+        "Formula Skrip Keranjang Kuning (Faceless) & Rundown Live",
+        "Sistem Rekrut, Brief Sampel & Komisi Tim Afiliator Brand"
+      ],
+      "details": [
+        "Kriteria Riset Niche & Produk Winning di TikTok Affiliate & Shopee Video",
+        "4 Gaya Video Affiliate Paling Menghasilkan (Termasuk Tanpa Tampil Wajah)",
+        "Panduan Naskah Live Streaming 60 Menit Anti Kehabisan Bahan Bicara",
+        "Strategi Khusus UMKM/Brand Mengelola Puluhan Afiliator + Bank Prompt Affiliate"
+      ]
+    },
+    {
+      "id": "ebook-ecommerce-ai",
+      "cat": "ai",
+      "catLabel": "Ebook E-Commerce AI",
+      "title": "Ebook Pengelolaan E-Commerce & Marketplace dengan AI",
+      "image": "images/07-display-ebook-ecommerce-ai.webp",
+      "normalPrice": 98000,
+      "promoPrice": 78400,
+      "format": "PDF Lengkap (Google Drive)",
+      "summary": "Optimasi toko Shopee, Tokopedia, TikTok Shop & website dengan AI: judul SEO, 7 slide foto katalog, voucher, iklan ROAS & CS.",
+      "perks": [
+        "Formula Judul SEO & Blueprint 7 Slide Foto Katalog",
+        "Strategi Harga Coret, Voucher Bertingkat & Kombo Hemat",
+        "Rumus ROAS Iklan Anti-Boncos & Template CS Bintang 5"
+      ],
+      "details": [
+        "Rumus Judul Produk SEO agar Tampil di Pencarian Teratas Marketplace",
+        "Panduan Urutan 7 Slide Foto Produk & Deskripsi Peningkat Konversi",
+        "Pengaturan Voucher Toko, Bundling & Kampanye Tanggal Kembar Tanpa Rugi",
+        "Perhitungan ROAS Aman Iklan Marketplace + Bank Prompt E-Commerce & Anti-Retur COD"
+      ]
+    },
+    {
+      "id": "ebook-pemula-ai",
+      "cat": "ai",
+      "catLabel": "Ebook Edukasi AI",
+      "title": "Ebook Pemula AI: Dari Tidak Mengerti Sampai Profesional",
+      "image": "images/08-display-ebook-pemula-ai.webp",
+      "normalPrice": 98000,
+      "promoPrice": 78400,
+      "format": "PDF Lengkap (Google Drive)",
+      "summary": "Panduan bertahap bahasa manusia paling mudah dipahami—dari benar-benar nol sampai mahir memakai AI untuk kerja, kuliah & cuan.",
+      "perks": [
+        "Ramah Pemula Tanpa Coding + Peta Alat AI Lengkap",
+        "6 Teknik Kerja Cerdas Hemat 10+ Jam Setiap Minggu",
+        "Workflow Profesional, 5 Peluang Cuan & Roadmap 14 Hari"
+      ],
+      "details": [
+        "Level 1: Memahami AI dari Nol & Peta Alat AI Teks, Gambar, Video & Dokumen",
+        "Level 2-3: Perbandingan Prompt Pemula vs Mahir + 6 Teknik Produktivitas Harian",
+        "Level 4: Prompt Chaining, Few-Shot, Membangun Asisten AI Khusus & Keamanan Data",
+        "Level 5: 5 Cara Menghasilkan Uang dari Skill AI + Jadwal Latihan Praktik 14 Hari"
+      ]
+    },
+    {
+      "id": "bundle-all",
+      "cat": "bundle",
+      "catLabel": "Super Bundling All-in-One",
+      "title": "Super Bundling Semua Produk Digital (7 Ebook + 5 Spreadsheet)",
+      "image": "images/09-display-super-bundling.webp",
+      "normalPrice": 398000,
+      "promoPrice": 318400,
+      "format": "7 PDF + 5 XLSX Lengkap (Google Drive)",
+      "summary": "Dapatkan SELURUH 7 Ebook (UMKM Bisnis, 77.777 Prompt, 99.999 Master Prompt, Sosmed, Afiliator, E-Commerce, Pemula AI) + 5 Spreadsheet UMKM!",
+      "perks": [
+        "Lengkap 12 File Siap Pakai (Total Nilai Satuan Rp 766.000!)",
+        "Harga Paket Normal Rp 398.000 -> Diskon 20% Jadi Rp 318.400",
+        "Akses Praktis Semua Folder Sekaligus + Bonus Konsultasi WA"
+      ],
+      "details": [
+        "1. Ebook Paket UMKM Bisnis Naik Kelas Digital",
+        "2. Ebook 77.777 Prompt AI — Starter Edition",
+        "3. Ebook 99.999 Master Prompt AI — Pro Master Edition",
+        "4. Ebook Pengelolaan Sosial Media dengan AI",
+        "5. Ebook Pengelolaan Afiliator dengan AI",
+        "6. Ebook Pengelolaan E-Commerce dengan AI",
+        "7. Ebook Pemula AI dari Nol Sampai Profesional",
+        "8. Seluruh 5 Spreadsheet UMKM Otomatis (Pembukuan, HPP/BEP, Stok, Order/CRM/Invoice, Konten/ROAS)"
+      ]
+    }
+  ],
+  "packages": [
+    {
+      "id": "web-starter",
+      "title": "Paket Web Starter (Mini-Web Katalog WA)",
+      "shortName": "1. Web Starter",
+      "target": "Cocok untuk UMKM pemula, kuliner, jasa & bisnis mahasiswa",
+      "normalPrice": 500000,
+      "promoPrice": 400000,
+      "time": "Estimasi jadi: 3 – 5 hari kerja",
+      "image": "images/01-display-jasa-website.webp",
+      "features": [
+        "Landing page 1 halaman responsif HP & Laptop",
+        "Gratis Domain .my.id/.biz.id + Hosting & SSL 1 Thn",
+        "Katalog hingga 15 produk/layanan + harga",
+        "Tombol Order otomatis ke WhatsApp",
+        "Integrasi Google Maps & link sosial media",
+        "Bantuan copywriting dasar + 2x revisi",
+        "Panduan singkat + Garansi maintenance 1 bulan"
+      ]
+    },
+    {
+      "id": "web-umkm",
+      "title": "Paket Web UMKM Bisnis (Company Profile Pro)",
+      "shortName": "2. Web UMKM Bisnis",
+      "target": "Cocok untuk UMKM berkembang, CV/PT, klinik, travel & katering",
+      "normalPrice": 1250000,
+      "promoPrice": 1000000,
+      "time": "Estimasi jadi: 5 – 7 hari kerja",
+      "image": "images/01-display-jasa-website.webp",
+      "features": [
+        "Hingga 5 halaman lengkap (Beranda s.d. Kontak)",
+        "Gratis Domain .COM + Cloud Hosting & SSL 1 Thn",
+        "Upload awal 30 produk + fitur Artikel/Blog",
+        "SEO Dasar + Daftar Google Search & Google Maps",
+        "1 Email Bisnis resmi (info@namausaha.com)",
+        "Floating WhatsApp + Form penawaran + 3x revisi",
+        "Video tutorial admin + Garansi maintenance 3 bulan"
+      ]
+    },
+    {
+      "id": "web-toko",
+      "title": "Paket Web Toko Online (E-Commerce Pro)",
+      "shortName": "3. Web Toko Online",
+      "target": "Cocok untuk brand fashion, oleh-oleh, skincare, grosir & ritel",
+      "normalPrice": 2250000,
+      "promoPrice": 1800000,
+      "time": "Estimasi jadi: 7 – 12 hari kerja",
+      "image": "images/01-display-jasa-website.webp",
+      "features": [
+        "Sistem Keranjang Belanja, Varian, Voucher & Checkout",
+        "Gratis Domain .COM/.ID + Hosting Bisnis & SSL 1 Thn",
+        "Upload awal 50 produk (tambah mandiri unlimited)",
+        "Hitung Ongkir Otomatis (JNE, J&T, SiCepat, POS)",
+        "Pembayaran QRIS / Transfer & Konfirmasi WA",
+        "3 Email Bisnis + Meta/TikTok Pixel + Laporan Order",
+        "Pelatihan 1-on-1 + Garansi maintenance 6 bulan"
+      ]
+    },
+    {
+      "id": "web-instansi",
+      "title": "Paket Web Instansi, Sekolah, Desa & Custom",
+      "shortName": "4. Web Instansi / Custom",
+      "target": "Cocok untuk sekolah, kampus, desa/BUMDes, koperasi & sistem khusus",
+      "normalPrice": 3500000,
+      "promoPrice": 2800000,
+      "time": "Estimasi jadi: 10 – 18 hari kerja",
+      "image": "images/01-display-jasa-website.webp",
+      "features": [
+        "Hingga 10+ halaman + Portal Berita, Agenda & Unduhan",
+        "Domain Resmi (.id / .sch.id / .or.id / .desa.id / .co.id)",
+        "Server Cloud cepat + SSL + Backup berkala",
+        "Formulir Pendaftaran / PPDB / Layanan Online (ekspor Excel)",
+        "Akses Multi-Admin + Opsi fitur sistem custom",
+        "Buku panduan SOP + In-house training tim admin",
+        "Garansi teknis & maintenance penuh 6 bulan"
+      ]
+    }
+  ]
+}

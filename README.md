@@ -1,34 +1,30 @@
-# Toko Online Dapur Digital Ngawi
+# Dapur Digital Ngawi — GitHub ke Vercel
 
-Website toko online resmi **Dapur Digital Ngawi** — *Kolaborasi Digital, Tumbuh Bersama*.
+Kit ini membuat Vercel mengekstrak situs statis opsi 2 saat build. Setelah repository GitHub tersambung ke project Vercel, setiap commit/push baru akan memicu deployment otomatis.
 
-## Produk yang Dijual (Promo Diskon 20%)
+## File yang diunggah ke repository GitHub
 
-- **Ebook 77.777 Prompt AI — Starter Edition** (27 halaman + Bank Excel 77.777 prompt)
-- **Ebook 99.999 Master Prompt AI — Pro Master Edition** (25 halaman + Bank Excel 99.999 prompt)
-- **Ebook Paket UMKM Bisnis Naik Kelas Digital**
-- **Ebook Pengelolaan Sosial Media dengan AI**
-- **Ebook Pengelolaan Afiliator dengan AI**
-- **Ebook Pengelolaan E-Commerce dengan AI**
-- **Ebook Pemula AI: Nol Sampai Profesional**
-- **Paket Spreadsheet UMKM 5-in-1** (Excel & Google Sheets)
-- **Super Bundling All-in-One** (7 Ebook + 2 Bank Prompt + 5 Spreadsheet)
-- **Jasa Pembuatan Website** (4 paket: Starter, UMKM Bisnis, Toko Online, Instansi/Sekolah/Desa)
+Unggah file-file di root kit ini ke **root repository**:
 
-## Cara Order
+- `Dapur-Digital-Ngawi-Opsi-2.zip`
+- `package.json`
+- `build.mjs`
+- `vercel.json`
 
-1. Pilih produk → masukkan ke keranjang
-2. Isi nama & email Google Drive
-3. Klik **Beli Sekarang via WhatsApp** → pesanan otomatis terkirim ke admin
-4. Bayar via **Transfer BCA 0670059464 a.n. Irpan Kurniawan**, QRIS, atau tunai di booth
-5. Akses file Google Drive langsung dikirim ke email pembeli
+Jangan ekstrak `Dapur-Digital-Ngawi-Opsi-2.zip` sebelum mengunggah; `build.mjs` mengekstraknya ke `dist/` saat deployment Vercel.
 
-## Kontak Resmi
+## Sambungkan ke project Vercel yang sudah memakai domain
 
-- **WhatsApp:** 0895337640337
-- **Instagram:** @dapurdigitalngawi
-- **Domisili:** Ngawi, Jawa Timur — Melayani Seluruh Indonesia
+1. Buat repository GitHub baru (atau gunakan repository yang memang khusus untuk situs ini) dan unggah keempat file di atas ke root-nya.
+2. Di Vercel, buka project lama `vercel-import-dapur-digital-ngawi` milik team `dapurdigitalngawi`.
+3. Buka **Settings → Git → Connect Git Repository**, pilih repository tadi, dan gunakan branch utama (`main` atau branch yang dipilih sebagai production).
+4. Pastikan root directory adalah root repository dan commit pertama deployment berakhir dengan status **READY/PROMOTED**.
+5. Vercel akan memakai `vercel.json`: `npm run build` mengekstrak website ke `dist/`, lalu Vercel menyajikan file statisnya.
 
-## Teknologi
+Project yang sama mempertahankan domain Vercel yang sudah terpasang. Repository GitHub menjadi sumber perubahan; commit baru pada branch production akan memicu deployment otomatis.
 
-Website statis (HTML + CSS + JavaScript) tanpa backend — mudah di-deploy ke GitHub Pages, Netlify, atau Vercel.
+## Catatan
+
+- Jangan mengunggah ZIP ini ke `vercel.com/drop` jika tujuannya mempertahankan project/domain lama; Vercel Drop membuat project baru.
+- Konektor GitHub tidak tersedia di sesi Arena ini, jadi pembuatan repository dan penyambungan Git pertama kali perlu dilakukan di situs GitHub/Vercel.
+- Setelah repo terhubung, uji homepage, `/assets/site.css`, `/assets/og-cover.jpg`, `/robots.txt`, dan `/sitemap.xml` pada domain produksi.

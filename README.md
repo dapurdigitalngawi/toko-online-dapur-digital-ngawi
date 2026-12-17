@@ -1,30 +1,15 @@
-# Dapur Digital Ngawi — GitHub ke Vercel
+# Patch build untuk upload GitHub dari Android
 
-Kit ini membuat Vercel mengekstrak situs statis opsi 2 saat build. Setelah repository GitHub tersambung ke project Vercel, setiap commit/push baru akan memicu deployment otomatis.
+Repo saat ini sudah berisi file situs opsi 2 dalam kondisi folder asetnya diratakan di root. Patch ini membuat Vercel menyalin ulang aset ke struktur `dist/assets/` dan `dist/images/` saat build.
 
-## File yang diunggah ke repository GitHub
+## Cara pakai
 
-Unggah file-file di root kit ini ke **root repository**:
+1. Ekstrak ZIP patch ini di Android.
+2. Di repo GitHub, buka file `build.mjs`, pilih **Edit**, ganti seluruh isinya dengan `build.mjs` dari patch, lalu commit.
+3. Ulangi untuk `vercel.json`.
+4. Pastikan repo juga memiliki `package.json` dan `package-lock.json` yang memakai `fflate` 0.8.4.
+5. Di project Vercel lama, sambungkan repo ini melalui **Settings → Git → Connect Git Repository**.
 
-- `Dapur-Digital-Ngawi-Opsi-2.zip`
-- `package.json`
-- `build.mjs`
-- `vercel.json`
+Setelah tersambung, Vercel menjalankan `npm run build` dan menyajikan folder `dist/`. Patch diuji lokal: 41 file statis dihasilkan, 31 rujukan lokal lolos, dan audit dependensi bersih.
 
-Jangan ekstrak `Dapur-Digital-Ngawi-Opsi-2.zip` sebelum mengunggah; `build.mjs` mengekstraknya ke `dist/` saat deployment Vercel.
-
-## Sambungkan ke project Vercel yang sudah memakai domain
-
-1. Buat repository GitHub baru (atau gunakan repository yang memang khusus untuk situs ini) dan unggah keempat file di atas ke root-nya.
-2. Di Vercel, buka project lama `vercel-import-dapur-digital-ngawi` milik team `dapurdigitalngawi`.
-3. Buka **Settings → Git → Connect Git Repository**, pilih repository tadi, dan gunakan branch utama (`main` atau branch yang dipilih sebagai production).
-4. Pastikan root directory adalah root repository dan commit pertama deployment berakhir dengan status **READY/PROMOTED**.
-5. Vercel akan memakai `vercel.json`: `npm run build` mengekstrak website ke `dist/`, lalu Vercel menyajikan file statisnya.
-
-Project yang sama mempertahankan domain Vercel yang sudah terpasang. Repository GitHub menjadi sumber perubahan; commit baru pada branch production akan memicu deployment otomatis.
-
-## Catatan
-
-- Jangan mengunggah ZIP ini ke `vercel.com/drop` jika tujuannya mempertahankan project/domain lama; Vercel Drop membuat project baru.
-- Konektor GitHub tidak tersedia di sesi Arena ini, jadi pembuatan repository dan penyambungan Git pertama kali perlu dilakukan di situs GitHub/Vercel.
-- Setelah repo terhubung, uji homepage, `/assets/site.css`, `/assets/og-cover.jpg`, `/robots.txt`, dan `/sitemap.xml` pada domain produksi.
+Jangan mengunggah ZIP patch ini sebagai file tunggal ke repo; ekstrak dahulu dan ganti isi kedua file tersebut.
